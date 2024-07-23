@@ -1,0 +1,60 @@
+# doc coki framework 0.0.4
+
+## instalação 
+De um gif clone nesse repositórios em um ide de sua preferência 
+
+Abra o arquivo "index.html" 
+
+## pasando probidades por class
+Existem class reservadas para certas probidades cor,bordas ect 
+
+Para passar uma probidades e um elemento use 
+`<p class="probidade1 propriedade2"</p>`
+
+
+## tabelas de cores suportadas
+Esses são as cores suportadas pela cuki 
+
+Azul(azul chapado) 
+Azulmar(azul médio) 
+Cazul(azul claro) 
+
+Verde(verde chapado) 
+Verdec(verder claro) 
+Verdefloresta(verde escuro) 
+
+Vermelho(vermelho chapado) 
+Vermelhoc(vermelho Claro) 
+Vermelhofogo(vermelho médio) 
+
+Branco
+
+Preto
+
+Let(laranja) 
+
+Roxo(roxo chapado) 
+Roxoc(roxo Claro) 
+
+Para mudar e cor de um elemento use 
+Class="nome fa cor"
+Exemplo
+<div class="branco"></div>
+Para mudar e cor de fundo use Bac+nome da cor 
+
+## sombra de texto
+
+Use a class "sombra_de_texto" para adiciona uma sombra a o elemento
+
+Também use a class sombra para criar uma caixa de sombra
+
+
+## bordas circulares 
+Use a class "ared" para criar bordas circulares
+
+## centralizando elementos
+Use a class "center" para centralizar os elementos 
+
+## rotacionado elementos
+Use a class "rotede" para rotacina em 180 os elementos
+
