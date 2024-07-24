@@ -1,4 +1,4 @@
-# doc coki framework 0.0.6
+# doc coki framework 0.0.5
 
 ## instalação 
 De um git clone nesse repositórios em um ide de sua preferência 
