@@ -1,7 +1,7 @@
-# doc coki framework 0.0.4
+# doc coki framework 0.0.6
 
 ## instalação 
-De um gif clone nesse repositórios em um ide de sua preferência 
+De um git clone nesse repositórios em um ide de sua preferência 
 
 Abra o arquivo "index.html" 
 
