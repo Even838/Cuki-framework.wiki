@@ -1,4 +1,4 @@
-# doc coki framework 0.0.5
+# doc coki framework 1.0.0
 
 ## instalação 
 De um git clone nesse repositórios em um ide de sua preferência 
@@ -59,3 +59,10 @@ Use a class "center" para centralizar os elementos
 ## rotacionado elementos
 Use a class "rotede180" para rotacina em 180 os elementos  e use rotede80 para rotacional em 80 
 
+## efeitos
+
+1- Fall-effect
+Irá fazer um efeito de "cair" no seu elemento
+
+2- Wave-effect
+Irar criar um efeito de "onda" em seu elemento
