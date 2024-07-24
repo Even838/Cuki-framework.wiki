@@ -51,10 +51,11 @@ Também use a class sombra para criar uma caixa de sombra
 
 ## bordas circulares 
 Use a class "ared" para criar bordas circulares
+Use do ared a o ared5 para deixar as bordas cada vez mais circular
 
 ## centralizando elementos
 Use a class "center" para centralizar os elementos 
 
 ## rotacionado elementos
-Use a class "rotede" para rotacina em 180 os elementos
+Use a class "rotede180" para rotacina em 180 os elementos  e use rotede80 para rotacional em 80 
 
