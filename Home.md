@@ -1,4 +1,4 @@
-# doc coki framework 1.0.0
+# doc coki framework 1.5.0
 
 ## instalação 
 De um git clone nesse repositórios em um ide de sua preferência 
@@ -56,8 +56,16 @@ Use do ared a o ared5 para deixar as bordas cada vez mais circular
 ## centralizando elementos
 Use a class "center" para centralizar os elementos 
 
+
+
 ## rotacionado elementos
 Use a class "rotede180" para rotacina em 180 os elementos  e use rotede80 para rotacional em 80 
+
+## cards
+Os recursos "cartões" em cuki são usados paa agrupa elementos use "card" para criar um 
+
+## rodapé
+Para criar um rodapé. Use a class rodapé
 
 ## efeitos
 
