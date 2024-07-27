@@ -1,4 +1,4 @@
-# doc coki framework 1.5.1
+# doc cuki framework 1.5.1
 
 ## instalação 
 De um git clone nesse repositórios em um ide de sua preferência 
