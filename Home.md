@@ -1,4 +1,4 @@
-# doc coki framework 1.5.0
+# doc coki framework 1.5.1
 
 ## instalação 
 De um git clone nesse repositórios em um ide de sua preferência 
@@ -74,3 +74,8 @@ Irá fazer um efeito de "cair" no seu elemento
 
 2- Wave-effect
 Irar criar um efeito de "onda" em seu elemento
+
+
+## cuki.js
+### função time 
+Chame a função "time()" para mostrar o horário atual no console
